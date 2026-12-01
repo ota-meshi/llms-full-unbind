@@ -21,7 +21,7 @@
     "eslint-plugin-jsdoc": "^65.0.0",
     "eslint-plugin-json-schema-validator": "^6.0.0",
     "eslint-plugin-jsonc": "^3.0.0",
-    "eslint-plugin-markdown-links": "^0.10.0",
+    "eslint-plugin-markdown-links": "^0.11.0",
     "eslint-plugin-markdown-preferences": "^0.44.0",
     "eslint-plugin-n": "^18.0.0",
     "eslint-plugin-node-dependencies": "^2.0.0",
