@@ -92,8 +92,8 @@ importers:
         specifier: ^1.0.0
         version: 1.24.3(supports-color@7.2.0)(zod@4.1.13)
       gunshi:
-        specifier: ^0.37.0
-        version: 0.37.1
+        specifier: ^1.0.0
+        version: 1.0.1
       llms-full-unbind:
         specifier: workspace:*
         version: link:../llms-full-unbind
@@ -942,6 +942,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -1346,8 +1347,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  gunshi@0.37.1:
-    resolution: {integrity: sha512-C3t35z65PQpAHay/gzEu4J/7SNWXn2NhfC4RfZQPxyOqkPfDTizthxCPoSU48OazoVherCuCpFDKI1qcY425Gw==}
+  gunshi@1.0.1:
+    resolution: {integrity: sha512-6T4IJIERkkuSDcvNsIAKOzj1KMBzHnFrc1AINUd3dgWb4PP/QbfAIsI12Gcj9WX4SV6QKtBzFy7e6ybE6P+rLQ==}
     engines: {node: '>= 22'}
 
   has-flag@4.0.0:
@@ -3502,7 +3503,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  gunshi@0.37.1: {}
+  gunshi@1.0.1: {}
 
   has-flag@4.0.0: {}
 
